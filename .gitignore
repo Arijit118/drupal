@@ -1,0 +1,12 @@
+# Ignore DDEV config (local only)
+.ddev/
+
+# Ignore vendor files (can be installed via Composer)
+vendor/
+
+# Ignore Drupal config files for local
+web/sites/*/settings.php
+web/sites/*/settings.ddev.php
+
+# Ignore generated files
+web/sites/*/files/
